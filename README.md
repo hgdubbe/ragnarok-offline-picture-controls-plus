@@ -8,6 +8,14 @@ Live scene grading and tone mapping for Ragnarok Offline 1.8.5 or later. Open **
 
 Choose Off, Reinhard, Filmic (ACES fit), Soft highlights, AgX, Khronos PBR Neutral, or Uncharted 2. The strength slider blends the selected curve with the untonemapped scene. Use **Apply changes** for a quick comparison; **Reset** restores the original neutral defaults.
 
+### In-game showcase
+
+![The same plaza shown with different Picture Controls+ settings.](docs/images/picture-controls-showcase.gif)
+
+The same plaza shown with different Picture Controls+ settings.
+
+*The GIF cycles through captured screenshots; it is not gameplay video.*
+
 ## Requirements
 
 Ragnarok Offline **1.8.5 or later**. Renewal and Pre-Renewal. No other suite mod is required.
