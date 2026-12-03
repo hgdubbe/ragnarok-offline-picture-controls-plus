@@ -45,7 +45,7 @@ If the tab is missing, confirm `eG-Picture-Controls-plus` is enabled, then reope
 
 ## Suite modules
 
-[Details+](https://git.miniserver.home.arpa/hen/ragnarok-offline-details-plus) | [Light+](https://git.miniserver.home.arpa/hen/ragnarok-offline-light-plus) | [Textures+](https://git.miniserver.home.arpa/hen/ragnarok-offline-textures-plus) | [Weather+](https://git.miniserver.home.arpa/hen/ragnarok-offline-weather-plus) | [Wildlife+](https://git.miniserver.home.arpa/hen/ragnarok-offline-wildlife-plus) | **Picture Controls+**
+[Environment+](https://github.com/hgdubbe/ragnarok-offline-environment-plus) | [Light+](https://github.com/hgdubbe/ragnarok-offline-light-plus) | [Textures+](https://github.com/hgdubbe/ragnarok-offline-textures-plus) | **Picture Controls+**
 
 ## Documentation
 
